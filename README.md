@@ -12,7 +12,7 @@ This interactive Power BI dashboard provides insights into Netflix's content lib
 
 ### Dashboard Preview
 
-![Netflix Dashboard Overview](.Netflix Overview.png)
+![Netflix Dashboard Overview](Netflix%20Overview.png)
 
 ---
 
@@ -151,7 +151,7 @@ A relational data model was created to organize the transformed data and support
 
 ### Data Model Screenshot
 
-![Netflix Data Model](.Data Model.png)
+![Netflix Data Model](Data%20Model.png)
 
 ---
 
@@ -231,7 +231,7 @@ The dashboard consists of three interactive analytical pages.
 
 ### 1. Netflix Analytics Overview
 
-![Netflix Analytics Overview](.Netflix Overview.png)
+![Netflix Dashboard Overview](Netflix%20Overview.png)
 
 This page provides a high-level overview of the Netflix content catalogue.
 
@@ -246,7 +246,7 @@ This page provides a high-level overview of the Netflix content catalogue.
 
 ### 2. Genre Analysis
 
-![Netflix Genre Analysis](.Genre Analysis.png)
+![Netflix Genre Analysis](Genre%20Analysis.png)
 
 This page focuses on understanding genre-wise content distribution.
 
@@ -259,7 +259,7 @@ This page focuses on understanding genre-wise content distribution.
 
 ### 3. Country Analysis
 
-![Netflix Country Analysis](.Country Analysis.png)
+![Netflix Country Analysis](Country%20Analysis.png)
 
 This page analyzes the geographical distribution of Netflix content.
 
@@ -351,7 +351,7 @@ Based on the analysis, the following recommendations can be considered:
 netflix-powerbi-analysis/
 │
 ├── data/
-│   └── Netflix_Analytics_Practice_Dataset.xlsx
+│   └── Netflix_Analytics_Practice_Dataset(1)(1).xlsx
 │
 ├── images/
 │   ├── Netflix Overview.png
@@ -359,10 +359,7 @@ netflix-powerbi-analysis/
 │   ├── Country Analysis.png
 │   └── Data Model.png
 │
-├── docs/
-│   └── Netflix_Dashboard.pdf
-│
-├── Netflix_Analysis.pbix
+├── Netflix Analysis.pbix
 │
 └── README.md
 ```
