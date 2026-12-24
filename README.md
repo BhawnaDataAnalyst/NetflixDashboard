@@ -375,7 +375,7 @@ Follow these steps to explore the project on your local machine.
 Open your terminal or command prompt and run:
 
 ```bash
-git clone https://github.com/<your-username>/netflix-powerbi-analysis.git
+git clone https://github.com/BhawnaDataAnalyst/NetflixDashboard.git
 ```
 
 ### Step 2: Open the Power BI File
@@ -383,7 +383,7 @@ git clone https://github.com/<your-username>/netflix-powerbi-analysis.git
 Navigate to the downloaded repository and open:
 
 ```text
-Netflix_Analysis.pbix
+Netflix Analysis.pbix
 ```
 
 ### Step 3: Update the Data Source
